@@ -6,7 +6,7 @@ package awscdkcloudassemblyschema
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import cloud_assembly_schema "github.com/cdklabs/cloud-assembly-schema-go/awscdkcloudassemblyschema"
+//   import "github.com/cdklabs/cloud-assembly-schema-go/awscdkcloudassemblyschema"
 //
 //   var assumeRoleAdditionalOptions interface{}
 //
@@ -99,6 +99,7 @@ package awscdkcloudassemblyschema
 //   				},
 //   				"packaging": cloud_assembly_schema.FileAssetPackaging_FILE,
 //   				"path": jsii.String("path"),
+//   				"symlinks": cloud_assembly_schema.FileAssetSymlinks_FOLLOW_ALL,
 //   			},
 //
 //   			// the properties below are optional

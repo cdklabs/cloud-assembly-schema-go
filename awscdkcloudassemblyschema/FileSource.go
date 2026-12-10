@@ -6,7 +6,7 @@ package awscdkcloudassemblyschema
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import cloud_assembly_schema "github.com/cdklabs/cloud-assembly-schema-go/awscdkcloudassemblyschema"
+//   import "github.com/cdklabs/cloud-assembly-schema-go/awscdkcloudassemblyschema"
 //
 //   fileSource := &FileSource{
 //   	Executable: []*string{
@@ -14,6 +14,7 @@ package awscdkcloudassemblyschema
 //   	},
 //   	Packaging: cloud_assembly_schema.FileAssetPackaging_FILE,
 //   	Path: jsii.String("path"),
+//   	Symlinks: cloud_assembly_schema.FileAssetSymlinks_FOLLOW_ALL,
 //   }
 //
 type FileSource struct {
@@ -33,5 +34,11 @@ type FileSource struct {
 	// Default: - Exactly one of `executable` and `path` is required.
 	//
 	Path *string `field:"optional" json:"path" yaml:"path"`
+	// How to handle symlinks when processing the given path.
+	//
+	// Only allowed when `path` is specified and `packaging` is set to `ZIP_DIRECTORY`.
+	// Default: FOLLOW_ALL.
+	//
+	Symlinks FileAssetSymlinks `field:"optional" json:"symlinks" yaml:"symlinks"`
 }
 

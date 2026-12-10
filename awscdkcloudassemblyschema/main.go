@@ -185,6 +185,14 @@ func init() {
 			"ZIP_DIRECTORY": FileAssetPackaging_ZIP_DIRECTORY,
 		},
 	)
+	_jsii_.RegisterEnum(
+		"@aws-cdk/cloud-assembly-schema.FileAssetSymlinks",
+		reflect.TypeOf((*FileAssetSymlinks)(nil)).Elem(),
+		map[string]interface{}{
+			"FOLLOW_ALL": FileAssetSymlinks_FOLLOW_ALL,
+			"FOLLOW_INTERNAL_REJECT_EXTERNAL": FileAssetSymlinks_FOLLOW_INTERNAL_REJECT_EXTERNAL,
+		},
+	)
 	_jsii_.RegisterStruct(
 		"@aws-cdk/cloud-assembly-schema.FileDestination",
 		reflect.TypeOf((*FileDestination)(nil)).Elem(),
